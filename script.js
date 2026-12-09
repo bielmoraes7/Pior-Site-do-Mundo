@@ -144,7 +144,7 @@ nicknameBtn.addEventListener('click', () => {
   // -------------------------
   if (inputValue === "MORAESDEV") {
     alert("Modo dev ativado! Pulando etapas...");
-    showStage(14);
+    showStage(13);
 
     showStage(14); // vai direto para Stage 13
 
