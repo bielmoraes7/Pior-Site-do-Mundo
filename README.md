@@ -72,6 +72,7 @@ Desenvolvedor e criador do projeto.
 Apaixonado por tecnologia, humor e experiências interativas que não fazem o menor sentido, mas divertem muito.
 
 📧 Contato: [gabrielmoraesdev@outlook.com]
+
 🐙 GitHub: https://github.com/bielmoraes7
 
 >⭐ Se você riu ou achou genialmente inútil, deixe uma estrela no repositório!
